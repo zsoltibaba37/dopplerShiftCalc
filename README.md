@@ -1,4 +1,4 @@
-# Dopple Shift Calc
+# Doppler Shift Calc
 
 ---
 
